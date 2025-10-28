@@ -1,0 +1,76 @@
+/* color variables — change these values to whatever colors you want */
+:root{
+  --bg: #ffffff;
+  --text: #e6e6e6;     /* main text color */
+  --muted: #cfcfcf;    /* list / secondary text */
+  --accent: #7f5fff;   /* links / highlights */
+  --header-bg: #ffffff;
+  --footer-bg: #ffffff;
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+}
+
+header {
+    background-color: hsl(0, 0%, 0%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #ffffff;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    color: rgb(255, 255, 255);
+}
+
+li {
+    margin: 5px 0;
+    color: rgb(255, 255, 255);
+}
+
+ol {
+    margin: 10px 0;
+    color: rgb(255, 255, 255);
+}
+
+figure {
+    text-align: center;
+    margin: 20px 0;
+    color: rgb(255, 255, 255);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+p {
+    margin: 10px 0;
+    color: rgb(255, 255, 255)
+
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: hsl(0, 0%, 0%);
+    color: rgb(255, 255, 255);
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
